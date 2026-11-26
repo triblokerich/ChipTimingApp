@@ -1,0 +1,12 @@
+open ftp://eet_user:jg5%21%21qqqFGDdfh@77.68.93.27/ -rawsettings ProxyPort=0
+
+lcd Results
+
+cd /eet_user/Results
+
+put *
+
+exit
+
+# Execute the script using a command like:
+# "C:\Program Files (x86)\WinSCP\WinSCP.exe" /log="C:\writable\path\to\log\WinSCP.log" /ini=nul /script="C:\path\to\script\script.txt"
